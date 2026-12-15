@@ -12,3 +12,5 @@ Run it with `python3 main.py`. It writes the line to `entry.txt` inside
 ![reward](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/yuniasandria/missed-9am-b566r/reward.svg)
 
 Bounty: https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09
+
+[View the bounty on make.fun](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
